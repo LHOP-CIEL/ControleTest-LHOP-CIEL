@@ -129,7 +129,6 @@
   <ItemGroup>
     <ClCompile Include="Fct.cpp" />
     <ClCompile Include="ControleTest.cpp" />
-    <ClCompile Include="tests.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="README.md" />
