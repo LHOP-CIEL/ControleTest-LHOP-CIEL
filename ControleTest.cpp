@@ -10,5 +10,18 @@
 int main()
 {
     std::cout << "Controle 1\n";
+    int age;
+
+    std::cout << "Veuillez saisir votre age : ";
+    std::cin >> age;
+
+    if (AgeValide(age)) {
+        std::cout << "Age valide !\n";
+    }
+    else {
+        std::cout << "Age invalide (doit etre entre 1 et 120 ans).\n";
+    }
+
+    return 0;
 }
 

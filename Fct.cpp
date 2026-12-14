@@ -3,6 +3,11 @@
 
 bool AgeValide(int age)
 {
-  return true;
+	if (age > 0 && age <= 120)
+	{return true; }
+	
+	else
+	{ return false; }
 }
+
 
